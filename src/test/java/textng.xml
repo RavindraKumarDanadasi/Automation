@@ -5,6 +5,7 @@
     <class name="selenium.tc1"/>
     <class name="selenium.tc2"/>
       <class name="selenium.tc3"/>
+      <class name="selenium.tc4"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
